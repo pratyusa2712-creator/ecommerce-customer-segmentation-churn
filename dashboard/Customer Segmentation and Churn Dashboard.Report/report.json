@@ -1,0 +1,266 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"linguisticSchemaSyncVersion\": 0, \"objects\": {\"section\": [{\"properties\": {\"verticalAlignment\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "ReportSection1",
+      "displayName": "Overview",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 0,
+          "width": 1240,
+          "height": 64,
+          "config": "{\"name\": \"998f619ed90f41d4b478\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 0, \"width\": 1240, \"height\": 64}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"E-commerce customers at a glance\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"UK online gift retailer \\u00b7 1 Dec 2010 \\u2013 9 Dec 2011 \\u00b7 cleaned data: cancelled orders and non-product lines removed\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#666666\"}}]}]}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 2000,
+          "width": 295,
+          "height": 100,
+          "config": "{\"name\": \"dd470212a413462d951a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 2000, \"width\": 295, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.Total Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"customer_scores.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 330,
+          "y": 80,
+          "z": 3000,
+          "width": 295,
+          "height": 100,
+          "config": "{\"name\": \"c85ba3390cfc4639ba48\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 330, \"y\": 80, \"z\": 3000, \"width\": 295, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Customers\"}, \"Name\": \"customer_scores.Customers\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 640,
+          "y": 80,
+          "z": 4000,
+          "width": 295,
+          "height": 100,
+          "config": "{\"name\": \"5c864ae4b2144d5c831e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 80, \"z\": 4000, \"width\": 295, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.Total Orders\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"customer_scores.Total Orders\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Orders'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 950,
+          "y": 80,
+          "z": 5000,
+          "width": 310,
+          "height": 100,
+          "config": "{\"name\": \"f98cb782eb4e4d2ea078\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 950, \"y\": 80, \"z\": 5000, \"width\": 310, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.Avg Order Value\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Avg Order Value\"}, \"Name\": \"customer_scores.Avg Order Value\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Average order value'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 195,
+          "z": 6000,
+          "width": 620,
+          "height": 255,
+          "config": "{\"name\": \"72c4bd40be834948b2d8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 195, \"z\": 6000, \"width\": 620, \"height\": 255}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"monthly_activity.Month\", \"active\": true}], \"Y\": [{\"queryRef\": \"monthly_activity.Monthly Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"monthly_activity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"monthly_activity.Month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Revenue\"}, \"Name\": \"monthly_activity.Monthly Revenue\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"valueAxis\": [{\"properties\": {\"start\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly revenue (Dec 2010 \\u2013 Nov 2011)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 650,
+          "y": 195,
+          "z": 7000,
+          "width": 610,
+          "height": 255,
+          "config": "{\"name\": \"eecc8e8a3da2481889b4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 195, \"z\": 7000, \"width\": 610, \"height\": 255}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"monthly_activity.Month\", \"active\": true}], \"Y\": [{\"queryRef\": \"monthly_activity.Active Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"monthly_activity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"monthly_activity.Month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Active Customers\"}, \"Name\": \"monthly_activity.Active Customers\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"valueAxis\": [{\"properties\": {\"start\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Active customers per month'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 460,
+          "z": 8000,
+          "width": 620,
+          "height": 250,
+          "config": "{\"name\": \"1b813b5dd0f34d3abd58\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 460, \"z\": 8000, \"width\": 620, \"height\": 250}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"country_revenue.Country\", \"active\": true}], \"Y\": [{\"queryRef\": \"country_revenue.Country Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t2\", \"Entity\": \"country_revenue\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Country\"}, \"Name\": \"country_revenue.Country\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Country Revenue\"}, \"Name\": \"country_revenue.Country Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Country Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 10 countries by revenue'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 650,
+          "y": 460,
+          "z": 9000,
+          "width": 610,
+          "height": 250,
+          "config": "{\"name\": \"9a4442dcf0594dbf8656\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 460, \"z\": 9000, \"width\": 610, \"height\": 250}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"top_products.Description\", \"active\": true}], \"Y\": [{\"queryRef\": \"top_products.Product Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t3\", \"Entity\": \"top_products\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t3\"}}, \"Property\": \"Description\"}, \"Name\": \"top_products.Description\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t3\"}}, \"Property\": \"Product Revenue\"}, \"Name\": \"top_products.Product Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t3\"}}, \"Property\": \"Product Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 10 products by revenue'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection2",
+      "displayName": "Customer Segments",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 0,
+          "width": 1240,
+          "height": 64,
+          "config": "{\"name\": \"32b06a17eea442b1970a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 0, \"width\": 1240, \"height\": 64}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Customer segments\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"K-Means (k = 4) on log-scaled recency, frequency, spend and basket size \\u00b7 customers as of 11 Sep 2011, churn = no purchase in the next 90 days\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#666666\"}}]}]}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 2000,
+          "width": 620,
+          "height": 300,
+          "config": "{\"name\": \"ae90b11ff3ae48908f5f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 2000, \"width\": 620, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"segment_profiles.Segment\", \"active\": true}], \"Y\": [{\"queryRef\": \"segment_profiles.Segment Churn Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t4\", \"Entity\": \"segment_profiles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}, \"Name\": \"segment_profiles.Segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment Churn Rate\"}, \"Name\": \"segment_profiles.Segment Churn Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Actual 90-day churn rate by segment'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 650,
+          "y": 80,
+          "z": 3000,
+          "width": 610,
+          "height": 300,
+          "config": "{\"name\": \"952f9cb0a5034003a845\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 80, \"z\": 3000, \"width\": 610, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"segment_profiles.Segment\", \"active\": true}], \"Y\": [{\"queryRef\": \"segment_profiles.Segment Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t4\", \"Entity\": \"segment_profiles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}, \"Name\": \"segment_profiles.Segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment Customers\"}, \"Name\": \"segment_profiles.Segment Customers\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers per segment'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 390,
+          "z": 4000,
+          "width": 1240,
+          "height": 180,
+          "config": "{\"name\": \"f57d8b25cb6a4d1c9b5b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 390, \"z\": 4000, \"width\": 1240, \"height\": 180}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"segment_profiles.Segment\"}, {\"queryRef\": \"segment_profiles.Customers\"}, {\"queryRef\": \"segment_profiles.AvgRecency\"}, {\"queryRef\": \"segment_profiles.AvgFrequency\"}, {\"queryRef\": \"segment_profiles.AvgMonetary\"}, {\"queryRef\": \"segment_profiles.AvgOrderValue\"}, {\"queryRef\": \"segment_profiles.AvgItemsPerOrder\"}, {\"queryRef\": \"segment_profiles.ChurnRate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t4\", \"Entity\": \"segment_profiles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}, \"Name\": \"segment_profiles.Segment\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Customers\"}, \"Name\": \"segment_profiles.Customers\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"AvgRecency\"}, \"Name\": \"segment_profiles.AvgRecency\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"AvgFrequency\"}, \"Name\": \"segment_profiles.AvgFrequency\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"AvgMonetary\"}, \"Name\": \"segment_profiles.AvgMonetary\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"AvgOrderValue\"}, \"Name\": \"segment_profiles.AvgOrderValue\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"AvgItemsPerOrder\"}, \"Name\": \"segment_profiles.AvgItemsPerOrder\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"ChurnRate\"}, \"Name\": \"segment_profiles.ChurnRate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"SegmentOrder\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Segment profiles (averages per customer)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 580,
+          "z": 0,
+          "width": 1240,
+          "height": 130,
+          "config": "{\"name\": \"a1f8b5bd91e44394a2ba\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 580, \"z\": 0, \"width\": 1240, \"height\": 130}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Suggested actions\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"12pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"Champions: \", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\", \"fontWeight\": \"bold\"}}, {\"value\": \"frequent, recent, high spenders \\u2192 loyalty rewards, early access, referrals.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"Big-Basket Occasional: \", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\", \"fontWeight\": \"bold\"}}, {\"value\": \"rare but large orders \\u2192 account-style outreach timed to their buying cycle.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"Mid-Value At-Risk: \", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\", \"fontWeight\": \"bold\"}}, {\"value\": \"the largest group; half churn \\u2192 win-back offers before the Q4 peak.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"Low-Value Small Basket: \", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\", \"fontWeight\": \"bold\"}}, {\"value\": \"small orders, highest churn \\u2192 low-cost automated reactivation only.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}]}}]}}}"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection3",
+      "displayName": "Churn Risk",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 0,
+          "width": 1240,
+          "height": 64,
+          "config": "{\"name\": \"51dc5b65d93742a4bf61\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 0, \"width\": 1240, \"height\": 64}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Churn risk: who to contact next\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"Every customer scored as of 10 Dec 2011 \\u00b7 probability of no purchase in the next 90 days \\u00b7 Low \\u2264 30% < Medium \\u2264 60% < High\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#666666\"}}]}]}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 2000,
+          "width": 300,
+          "height": 160,
+          "config": "{\"name\": \"6bd8d11533714ef9b1eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 2000, \"width\": 300, \"height\": 160}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"segment_profiles.Segment\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t4\", \"Entity\": \"segment_profiles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}, \"Name\": \"segment_profiles.Segment\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Segment'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 250,
+          "z": 3000,
+          "width": 300,
+          "height": 130,
+          "config": "{\"name\": \"986ea3c1126345c0aea6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 250, \"z\": 3000, \"width\": 300, \"height\": 130}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.RiskBand\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RiskBand\"}, \"Name\": \"customer_scores.RiskBand\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Risk band'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 330,
+          "y": 80,
+          "z": 4000,
+          "width": 300,
+          "height": 100,
+          "config": "{\"name\": \"caea663e455244a7a97c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 330, \"y\": 80, \"z\": 4000, \"width\": 300, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Customers\"}, \"Name\": \"customer_scores.Customers\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 645,
+          "y": 80,
+          "z": 5000,
+          "width": 300,
+          "height": 100,
+          "config": "{\"name\": \"745e7a8e554146caa4a5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 645, \"y\": 80, \"z\": 5000, \"width\": 300, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.High Risk Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"High Risk Customers\"}, \"Name\": \"customer_scores.High Risk Customers\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'High-risk customers'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 960,
+          "y": 80,
+          "z": 6000,
+          "width": 300,
+          "height": 100,
+          "config": "{\"name\": \"d3b6692706454df99f85\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 80, \"z\": 6000, \"width\": 300, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.Avg Churn Probability\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Avg Churn Probability\"}, \"Name\": \"customer_scores.Avg Churn Probability\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Average churn probability'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 330,
+          "y": 190,
+          "z": 7000,
+          "width": 930,
+          "height": 190,
+          "config": "{\"name\": \"5d33cf874575460590c0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 330, \"y\": 190, \"z\": 7000, \"width\": 930, \"height\": 190}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"segment_profiles.Segment\"}], \"Columns\": [{\"queryRef\": \"customer_scores.RiskBand\"}], \"Values\": [{\"queryRef\": \"customer_scores.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}, {\"Name\": \"t4\", \"Entity\": \"segment_profiles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t4\"}}, \"Property\": \"Segment\"}, \"Name\": \"segment_profiles.Segment\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RiskBand\"}, \"Name\": \"customer_scores.RiskBand\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Customers\"}, \"Name\": \"customer_scores.Customers\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers by segment and risk band'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 390,
+          "z": 8000,
+          "width": 1240,
+          "height": 320,
+          "config": "{\"name\": \"ac17cf3c2c134840a214\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 390, \"z\": 8000, \"width\": 1240, \"height\": 320}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"customer_scores.CustomerID\"}, {\"queryRef\": \"customer_scores.Segment\"}, {\"queryRef\": \"customer_scores.RiskBand\"}, {\"queryRef\": \"customer_scores.ChurnProbability\"}, {\"queryRef\": \"customer_scores.Recency\"}, {\"queryRef\": \"customer_scores.Frequency\"}, {\"queryRef\": \"customer_scores.Monetary\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customer_scores\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"CustomerID\"}, \"Name\": \"customer_scores.CustomerID\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Segment\"}, \"Name\": \"customer_scores.Segment\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RiskBand\"}, \"Name\": \"customer_scores.RiskBand\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"ChurnProbability\"}, \"Name\": \"customer_scores.ChurnProbability\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Recency\"}, \"Name\": \"customer_scores.Recency\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Frequency\"}, \"Name\": \"customer_scores.Frequency\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Monetary\"}, \"Name\": \"customer_scores.Monetary\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"ChurnProbability\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers ranked by churn probability'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection4",
+      "displayName": "Model Performance",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 0,
+          "width": 1240,
+          "height": 64,
+          "config": "{\"name\": \"ededc0d3ebbb49ed91e4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 0, \"width\": 1240, \"height\": 64}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"How good is the churn model?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"Trained on customers as of 13 Jun 2011 \\u00b7 model chosen by 5-fold cross-validation \\u00b7 tested once on 11 Sep 2011, a later period it had not seen\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#666666\"}}]}]}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 2000,
+          "width": 1240,
+          "height": 175,
+          "config": "{\"name\": \"97fd02c156204233813b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 2000, \"width\": 1240, \"height\": 175}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"churn_test_results.Model\"}, {\"queryRef\": \"churn_test_results.ROC-AUC\"}, {\"queryRef\": \"churn_test_results.PR-AUC\"}, {\"queryRef\": \"churn_test_results.Accuracy\"}, {\"queryRef\": \"churn_test_results.Precision\"}, {\"queryRef\": \"churn_test_results.Recall\"}, {\"queryRef\": \"churn_test_results.F1\"}, {\"queryRef\": \"churn_test_results.Churn rate in top 20%\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t5\", \"Entity\": \"churn_test_results\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"Model\"}, \"Name\": \"churn_test_results.Model\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"ROC-AUC\"}, \"Name\": \"churn_test_results.ROC-AUC\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"PR-AUC\"}, \"Name\": \"churn_test_results.PR-AUC\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"Accuracy\"}, \"Name\": \"churn_test_results.Accuracy\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"Precision\"}, \"Name\": \"churn_test_results.Precision\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"Recall\"}, \"Name\": \"churn_test_results.Recall\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"F1\"}, \"Name\": \"churn_test_results.F1\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"Churn rate in top 20%\"}, \"Name\": \"churn_test_results.Churn rate in top 20%\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t5\"}}, \"Property\": \"ROC-AUC\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Out-of-time test results (3,363 customers, 43% churned)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 265,
+          "z": 3000,
+          "width": 620,
+          "height": 230,
+          "config": "{\"name\": \"fedc7fb8897040868179\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 265, \"z\": 3000, \"width\": 620, \"height\": 230}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"churn_cv_results.Model\", \"active\": true}], \"Y\": [{\"queryRef\": \"churn_cv_results.CV ROC-AUC\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t6\", \"Entity\": \"churn_cv_results\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t6\"}}, \"Property\": \"Model\"}, \"Name\": \"churn_cv_results.Model\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t6\"}}, \"Property\": \"CV ROC-AUC\"}, \"Name\": \"churn_cv_results.CV ROC-AUC\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t6\"}}, \"Property\": \"CV ROC-AUC\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cross-validated ROC-AUC on the training snapshot'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 650,
+          "y": 265,
+          "z": 4000,
+          "width": 610,
+          "height": 445,
+          "config": "{\"name\": \"c3f0f03b54d34dbdb9f5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 265, \"z\": 4000, \"width\": 610, \"height\": 445}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"churn_feature_importance.Feature\", \"active\": true}], \"Y\": [{\"queryRef\": \"churn_feature_importance.Feature Importance\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t7\", \"Entity\": \"churn_feature_importance\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t7\"}}, \"Property\": \"Feature\"}, \"Name\": \"churn_feature_importance.Feature\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t7\"}}, \"Property\": \"Feature Importance\"}, \"Name\": \"churn_feature_importance.Feature Importance\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t7\"}}, \"Property\": \"Feature Importance\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'What drives the prediction (drop in ROC-AUC when shuffled)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#191919'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E6E6E6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 505,
+          "z": 0,
+          "width": 620,
+          "height": 205,
+          "config": "{\"name\": \"428077da9dd34b60b932\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 505, \"z\": 0, \"width\": 620, \"height\": 205}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Reading the results\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"12pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"\\u2022 Logistic Regression was chosen by cross-validation and scores ROC-AUC 0.741 on the unseen period.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"\\u2022 The 20% of customers it ranks riskiest churned at 66% vs 43% overall (1.5\\u00d7 lift).\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"\\u2022 Purchase frequency carries most of the signal (0.723 on its own); the other features are correlated with it.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}, {\"textRuns\": [{\"value\": \"\\u2022 The model used for scoring was then retrained on the most recent snapshot.\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#191919\"}}]}]}}]}}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "customer_scores",
+        "columns": [
+          {
+            "name": "CustomerID",
+            "dataType": "int64",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "Frequency",
+            "dataType": "int64",
+            "sourceColumn": "Frequency",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Monetary",
+            "dataType": "double",
+            "sourceColumn": "Monetary",
+            "summarizeBy": "none",
+            "formatString": "£#,0.00"
+          },
+          {
+            "name": "TotalQuantity",
+            "dataType": "int64",
+            "sourceColumn": "TotalQuantity",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "TotalLines",
+            "dataType": "int64",
+            "sourceColumn": "TotalLines",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Recency",
+            "dataType": "int64",
+            "sourceColumn": "Recency",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "TenureDays",
+            "dataType": "int64",
+            "sourceColumn": "TenureDays",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "AvgOrderValue",
+            "dataType": "double",
+            "sourceColumn": "AvgOrderValue",
+            "summarizeBy": "none",
+            "formatString": "£#,0.00"
+          },
+          {
+            "name": "AvgItemsPerOrder",
+            "dataType": "double",
+            "sourceColumn": "AvgItemsPerOrder",
+            "summarizeBy": "none",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "ChurnProbability",
+            "dataType": "double",
+            "sourceColumn": "ChurnProbability",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "RiskBand",
+            "dataType": "string",
+            "sourceColumn": "RiskBand",
+            "summarizeBy": "none",
+            "sortByColumn": "RiskOrder"
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RiskOrder",
+            "dataType": "int64",
+            "sourceColumn": "RiskOrder",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "customer_scores",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"customer_scores.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"CustomerID\", Int64.Type}, {\"Frequency\", Int64.Type}, {\"Monetary\", type number}, {\"TotalQuantity\", Int64.Type}, {\"TotalLines\", Int64.Type}, {\"Recency\", Int64.Type}, {\"TenureDays\", Int64.Type}, {\"AvgOrderValue\", type number}, {\"AvgItemsPerOrder\", type number}, {\"ChurnProbability\", type number}, {\"RiskBand\", type text}, {\"Segment\", type text}}, \"en-US\"),",
+                "    RiskOrder = Table.AddColumn(Typed, \"RiskOrder\", each if [RiskBand] = \"Low\" then 1 else if [RiskBand] = \"Medium\" then 2 else 3, Int64.Type)",
+                "in",
+                "    RiskOrder"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Revenue",
+            "expression": "SUM(customer_scores[Monetary])",
+            "formatString": "£#,0"
+          },
+          {
+            "name": "Customers",
+            "expression": "COUNTROWS(customer_scores)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Orders",
+            "expression": "SUM(customer_scores[Frequency])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Avg Order Value",
+            "expression": "DIVIDE([Total Revenue], [Total Orders])",
+            "formatString": "£#,0.00"
+          },
+          {
+            "name": "High Risk Customers",
+            "expression": "CALCULATE(COUNTROWS(customer_scores), customer_scores[RiskBand] = \"High\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "High Risk Share",
+            "expression": "DIVIDE([High Risk Customers], [Customers])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Avg Churn Probability",
+            "expression": "AVERAGE(customer_scores[ChurnProbability])",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "monthly_activity",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Customers",
+            "dataType": "int64",
+            "sourceColumn": "Customers",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Orders",
+            "dataType": "int64",
+            "sourceColumn": "Orders",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none",
+            "formatString": "£#,0"
+          },
+          {
+            "name": "OrdersPerCustomer",
+            "dataType": "double",
+            "sourceColumn": "OrdersPerCustomer",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "AvgOrderValue",
+            "dataType": "double",
+            "sourceColumn": "AvgOrderValue",
+            "summarizeBy": "none",
+            "formatString": "£#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "monthly_activity",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"monthly_activity.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Month\", type text}, {\"Customers\", Int64.Type}, {\"Orders\", Int64.Type}, {\"Revenue\", type number}, {\"OrdersPerCustomer\", type number}, {\"AvgOrderValue\", type number}}, \"en-US\"),",
+                "    FullMonths = Table.SelectRows(Typed, each [Month] <> \"2011-12\")",
+                "in",
+                "    FullMonths"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Monthly Revenue",
+            "expression": "SUM(monthly_activity[Revenue])",
+            "formatString": "£#,0"
+          },
+          {
+            "name": "Active Customers",
+            "expression": "SUM(monthly_activity[Customers])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Orders per Customer",
+            "expression": "DIVIDE(SUM(monthly_activity[Orders]), SUM(monthly_activity[Customers]))",
+            "formatString": "0.00"
+          }
+        ]
+      },
+      {
+        "name": "country_revenue",
+        "columns": [
+          {
+            "name": "Country",
+            "dataType": "string",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none",
+            "formatString": "£#,0"
+          },
+          {
+            "name": "Share",
+            "dataType": "double",
+            "sourceColumn": "Share",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "country_revenue",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"country_revenue.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Country\", type text}, {\"Revenue\", type number}, {\"Share\", type number}}, \"en-US\"),",
+                "    Top10 = Table.FirstN(Table.Sort(Typed, {{\"Revenue\", Order.Descending}}), 10)",
+                "in",
+                "    Top10"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Country Revenue",
+            "expression": "SUM(country_revenue[Revenue])",
+            "formatString": "£#,0"
+          }
+        ]
+      },
+      {
+        "name": "top_products",
+        "columns": [
+          {
+            "name": "Description",
+            "dataType": "string",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none",
+            "formatString": "£#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "top_products",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"top_products.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Description\", type text}, {\"Revenue\", type number}}, \"en-US\"),",
+                "    Top10 = Table.FirstN(Table.Sort(Typed, {{\"Revenue\", Order.Descending}}), 10)",
+                "in",
+                "    Top10"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Product Revenue",
+            "expression": "SUM(top_products[Revenue])",
+            "formatString": "£#,0"
+          }
+        ]
+      },
+      {
+        "name": "segment_profiles",
+        "columns": [
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none",
+            "sortByColumn": "SegmentOrder"
+          },
+          {
+            "name": "Customers",
+            "dataType": "int64",
+            "sourceColumn": "Customers",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "AvgRecency",
+            "dataType": "double",
+            "sourceColumn": "AvgRecency",
+            "summarizeBy": "none",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "AvgFrequency",
+            "dataType": "double",
+            "sourceColumn": "AvgFrequency",
+            "summarizeBy": "none",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "AvgMonetary",
+            "dataType": "double",
+            "sourceColumn": "AvgMonetary",
+            "summarizeBy": "none",
+            "formatString": "£#,0"
+          },
+          {
+            "name": "AvgOrderValue",
+            "dataType": "double",
+            "sourceColumn": "AvgOrderValue",
+            "summarizeBy": "none",
+            "formatString": "£#,0"
+          },
+          {
+            "name": "AvgItemsPerOrder",
+            "dataType": "double",
+            "sourceColumn": "AvgItemsPerOrder",
+            "summarizeBy": "none",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "ChurnRate",
+            "dataType": "double",
+            "sourceColumn": "ChurnRate",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "SegmentOrder",
+            "dataType": "int64",
+            "sourceColumn": "SegmentOrder",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "segment_profiles",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"segment_profiles.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Segment\", type text}, {\"Customers\", Int64.Type}, {\"AvgRecency\", type number}, {\"AvgFrequency\", type number}, {\"AvgMonetary\", type number}, {\"AvgOrderValue\", type number}, {\"AvgItemsPerOrder\", type number}, {\"ChurnRate\", type number}}, \"en-US\"),",
+                "    Sorted = Table.Sort(Typed, {{\"ChurnRate\", Order.Ascending}}),",
+                "    SegmentOrder = Table.AddIndexColumn(Sorted, \"SegmentOrder\", 1, 1, Int64.Type)",
+                "in",
+                "    SegmentOrder"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Segment Churn Rate",
+            "expression": "AVERAGE(segment_profiles[ChurnRate])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Segment Customers",
+            "expression": "SUM(segment_profiles[Customers])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "churn_test_results",
+        "columns": [
+          {
+            "name": "Model",
+            "dataType": "string",
+            "sourceColumn": "Model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ROC-AUC",
+            "dataType": "double",
+            "sourceColumn": "ROC-AUC",
+            "summarizeBy": "none",
+            "formatString": "0.000"
+          },
+          {
+            "name": "PR-AUC",
+            "dataType": "double",
+            "sourceColumn": "PR-AUC",
+            "summarizeBy": "none",
+            "formatString": "0.000"
+          },
+          {
+            "name": "Accuracy",
+            "dataType": "double",
+            "sourceColumn": "Accuracy",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Precision",
+            "dataType": "double",
+            "sourceColumn": "Precision",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Recall",
+            "dataType": "double",
+            "sourceColumn": "Recall",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "F1",
+            "dataType": "double",
+            "sourceColumn": "F1",
+            "summarizeBy": "none",
+            "formatString": "0.000"
+          },
+          {
+            "name": "Churn rate in top 20%",
+            "dataType": "double",
+            "sourceColumn": "Churn rate in top 20%",
+            "summarizeBy": "none",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "churn_test_results",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"churn_test_results.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Model\", type text}, {\"ROC-AUC\", type number}, {\"PR-AUC\", type number}, {\"Accuracy\", type number}, {\"Precision\", type number}, {\"Recall\", type number}, {\"F1\", type number}, {\"Churn rate in top 20%\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Test ROC-AUC",
+            "expression": "MAX(churn_test_results[ROC-AUC])",
+            "formatString": "0.000"
+          }
+        ]
+      },
+      {
+        "name": "churn_cv_results",
+        "columns": [
+          {
+            "name": "Model",
+            "dataType": "string",
+            "sourceColumn": "Model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CV ROC-AUC mean",
+            "dataType": "double",
+            "sourceColumn": "CV ROC-AUC mean",
+            "summarizeBy": "none",
+            "formatString": "0.000"
+          },
+          {
+            "name": "CV ROC-AUC std",
+            "dataType": "double",
+            "sourceColumn": "CV ROC-AUC std",
+            "summarizeBy": "none",
+            "formatString": "0.000"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "churn_cv_results",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"churn_cv_results.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Model\", type text}, {\"CV ROC-AUC mean\", type number}, {\"CV ROC-AUC std\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "CV ROC-AUC",
+            "expression": "AVERAGE(churn_cv_results[CV ROC-AUC mean])",
+            "formatString": "0.000"
+          }
+        ]
+      },
+      {
+        "name": "churn_feature_importance",
+        "columns": [
+          {
+            "name": "Feature",
+            "dataType": "string",
+            "sourceColumn": "Feature",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Importance",
+            "dataType": "double",
+            "sourceColumn": "Importance",
+            "summarizeBy": "none",
+            "formatString": "0.000"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "churn_feature_importance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"churn_feature_importance.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Feature\", type text}, {\"Importance\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Feature Importance",
+            "expression": "SUM(churn_feature_importance[Importance])",
+            "formatString": "0.000"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "segment_to_customers",
+        "fromTable": "customer_scores",
+        "fromColumn": "Segment",
+        "toTable": "segment_profiles",
+        "toColumn": "Segment"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:\\E-Commerce Customer Segmentation & Churn Prediction\\reports\\powerbi\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"customer_scores\", \"monthly_activity\", \"country_revenue\", \"top_products\", \"segment_profiles\", \"churn_test_results\", \"churn_cv_results\", \"churn_feature_importance\"]"
+      }
+    ]
+  }
+}

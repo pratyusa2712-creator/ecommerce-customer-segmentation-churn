@@ -1,0 +1,21 @@
+# Data: download data.csv from Kaggle into data/raw/ (see README)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI Desktop local cache / settings for the .pbip project
+dashboard/**/.pbi/
