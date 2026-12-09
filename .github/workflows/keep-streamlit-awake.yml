@@ -1,0 +1,42 @@
+name: Keep Streamlit app awake
+
+# Streamlit Community Cloud puts apps to sleep after 12 hours without a visit.
+# This opens the live app in a headless browser every 6 hours.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  visit-app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install headless browser
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Visit the app
+        env:
+          APP_URL: https://ecommerce-customer-segmentation-churn-pratyusa.streamlit.app/
+        run: python .github/scripts/keep_awake.py
+
+      - name: Save a screenshot if the app did not load
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: streamlit-page
+          path: streamlit-page.png
+          if-no-files-found: ignore
