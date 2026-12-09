@@ -159,7 +159,7 @@ with tab_model:
         "- **Tested once** on customers as of **11 Sep 2011** (label: no purchase by 9 Dec 2011), a later period the model never saw."
     )
     st.markdown("**Out-of-time test results**")
-    st.dataframe(tables["test"].set_index("Model").round(3), width="stretch")
+    st.dataframe(tables["test"].set_index("Model").style.format(precision=3, na_rep="–"), width="stretch")
     st.markdown("**5-fold cross-validation on the training snapshot (ROC-AUC)**")
     st.dataframe(tables["cv"].set_index("Model").round(3), width="stretch")
     st.markdown("**Permutation importance (drop in ROC-AUC when a feature is shuffled)**")

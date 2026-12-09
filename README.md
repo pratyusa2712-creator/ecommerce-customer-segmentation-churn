@@ -2,7 +2,7 @@
 
 Who are an online retailer's customers, and who is about to stop buying? This project segments **4,324 customers** of a UK online gift retailer by purchasing behaviour, and predicts **90-day churn** with a model validated on a later time period it never saw.
 
-**🔗 Live app:** _LIVE_APP_URL_  ·  **Data:** [UCI Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail) (541,909 transactions, Dec 2010 – Dec 2011)
+**🔗 Live app:** [ecommerce-customer-segmentation-churn-pratyusa.streamlit.app](https://ecommerce-customer-segmentation-churn-pratyusa.streamlit.app/)  ·  **Data:** [UCI Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail) (541,909 transactions, Dec 2010 – Dec 2011)
 
 ![Churn rate by segment](reports/figures/segment_churn.png)
 
